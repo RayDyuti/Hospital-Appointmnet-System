@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MedBook</string>
+    <string name="tagline">Your Health, Our Priority</string>
+
+    <!-- Home -->
+    <string name="choose_department">Choose Your Department</string>
+    <string name="subtitle_home">Select a medical specialty to book your appointment</string>
+
+    <!-- Departments -->
+    <string name="dept_ortho">Orthopedics</string>
+    <string name="dept_dental">Dental</string>
+    <string name="dept_gynaeco">Gynaecology</string>
+    <string name="dept_cardio">Cardiology</string>
+    <string name="dept_derma">Dermatology</string>
+    <string name="dept_neuro">Neurology</string>
+    <string name="dept_paeds">Paediatrics</string>
+    <string name="dept_ent">ENT</string>
+
+    <!-- Booking Form -->
+    <string name="book_appointment">Book Appointment</string>
+    <string name="patient_details">Patient Details</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_symptoms">Describe your symptoms (optional)</string>
+    <string name="label_gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="other">Other</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="confirm_book">Confirm Booking</string>
+
+    <!-- Validation -->
+    <string name="err_name_empty">Please enter your name</string>
+    <string name="err_age_empty">Please enter your age</string>
+    <string name="err_phone_empty">Please enter your phone number</string>
+    <string name="err_date_empty">Please select a date</string>
+    <string name="err_time_empty">Please select a time</string>
+    <string name="err_gender_empty">Please select gender</string>
+
+    <!-- Loading -->
+    <string name="finding_doctor">Finding the best doctor for you…</string>
+    <string name="please_wait">Please wait</string>
+
+    <!-- Confirmation -->
+    <string name="booking_confirmed">Appointment Confirmed!</string>
+    <string name="your_doctor">Your Assigned Doctor</string>
+    <string name="years_exp">yrs experience</string>
+    <string name="appointment_details">Appointment Details</string>
+    <string name="book_another">Book Another Appointment</string>
+    <string name="go_home">Back to Home</string>
+    <string name="dept_label">Department</string>
+    <string name="date_label">Date</string>
+    <string name="time_label">Time</string>
+    <string name="patient_label">Patient</string>
+</resources>

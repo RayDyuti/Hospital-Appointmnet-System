@@ -1,0 +1,32 @@
+# Android
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
+local.properties
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aar
+*.jks
+*.keystore
+
+# Python/Django
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+db.sqlite3
+Server/db.sqlite3
+*.log
+out.log
+out.txt
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini

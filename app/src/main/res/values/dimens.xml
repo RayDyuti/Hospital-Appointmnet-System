@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="button_corner_radius">12dp</dimen>
+    <dimen name="input_corner_radius">10dp</dimen>
+
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="toolbar_elevation">6dp</dimen>
+
+    <dimen name="dept_card_height">140dp</dimen>
+    <dimen name="dept_icon_size">48dp</dimen>
+
+    <dimen name="text_title">22sp</dimen>
+    <dimen name="text_subtitle">14sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors -->
+    <color name="primary">#006D77</color>
+    <color name="primary_dark">#004E57</color>
+    <color name="primary_variant">#83C5BE</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Accent / secondary -->
+    <color name="accent">#E29578</color>
+    <color name="accent_dark">#B5725B</color>
+    <color name="on_accent">#FFFFFF</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F8FDFE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_card">#EDF6F9</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A2E35</color>
+    <color name="text_secondary">#546E7A</color>
+    <color name="text_hint">#90A4AE</color>
+
+    <!-- Misc -->
+    <color name="divider">#D0E8EC</color>
+    <color name="star_gold">#FFB300</color>
+    <color name="success">#2E7D32</color>
+    <color name="error">#C62828</color>
+
+    <!-- Splash gradient start/end -->
+    <color name="splash_start">#004E57</color>
+    <color name="splash_end">#006D77</color>
+</resources>
